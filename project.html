@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>فروشگاه اینترنتی من</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <h2>فروشگاه من 🛍️</h2>
+
+        <nav>
+            <a href="#">خانه</a>
+            <a href="#products">محصولات</a>
+            <a href="#about">درباره ما</a>
+        </nav>
+
+        <button onclick="showCart()">
+            🛒 سبد خرید (<span id="count">0</span>)
+        </button>
+
+    </header>
+
+
+    <!-- Banner -->
+
+    <section class="banner">
+
+        <h1>به فروشگاه ما خوش آمدید</h1>
+
+        <p>بهترین محصولات با مناسب‌ترین قیمت</p>
+
+    </section>
+
+
+    <!-- Search -->
+
+    <section class="search">
+
+        <input type="text" id="searchInput"
+        placeholder="جستجوی محصول...">
+
+        <button onclick="searchProduct()">جستجو</button>
+
+    </section>
+
+
+    <!-- Products -->
+
+    <h2 class="title" id="products">محصولات فروشگاه</h2>
+
+    <section class="products">
+
+
+        <div class="product">
+
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400">
+
+            <h3>گوشی موبایل</h3>
+
+            <p class="price">۲۰,۰۰۰,۰۰۰ تومان</p>
+
+            <button onclick="addToCart('گوشی موبایل', 20000000)">
+                افزودن به سبد خرید
+            </button>
+
+        </div>
+
+
+        <div class="product">
+
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400">
+
+            <h3>لپ تاپ</h3>
+
+            <p class="price">۵۰,۰۰۰,۰۰۰ تومان</p>
+
+            <button onclick="addToCart('لپ تاپ', 50000000)">
+                افزودن به سبد خرید
+            </button>
+
+        </div>
+
+
+        <div class="product">
+
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400">
+
+            <h3>هدفون</h3>
+
+            <p class="price">۳,۰۰۰,۰۰۰ تومان</p>
+
+            <button onclick="addToCart('هدفون', 3000000)">
+                افزودن به سبد خرید
+            </button>
+
+        </div>
+
+
+        <div class="product">
+
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400">
+
+            <h3>ساعت هوشمند</h3>
+
+            <p class="price">۵,۰۰۰,۰۰۰ تومان</p>
+
+            <button onclick="addToCart('ساعت هوشمند', 5000000)">
+                افزودن به سبد خرید
+            </button>
+
+        </div>
+
+
+    </section>
+
+
+    <!-- About -->
+
+    <section class="about" id="about">
+
+        <h2>درباره ما</h2>
+
+        <p>
+            ما تلاش می‌کنیم بهترین تجربه خرید اینترنتی را برای شما فراهم کنیم.
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>تمام حقوق محفوظ است © 2026</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
