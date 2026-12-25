@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>فروشگاه اینترنتی من</title>
+
+    <style>
+
+        body {
+            font-family: Tahoma;
+            margin: 0;
+            background-color: #f2f2f2;
+        }
+
+        /* Header */
+
+        header {
+            background-color: #222;
+            color: rgb(205, 170, 170);
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h2 {
+            margin: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        /* Search */
+
+        .search {
+            text-align: center;
+            padding: 25px;
+        }
+
+        .search input {
+            padding: 12px;
+            width: 250px;
+            border: 1px solid gray;
+            border-radius: 5px;
+        }
+
+        .search button {
+            padding: 12px;
+            background-color: #2196F3;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+
+        /* Products */
+
+        .products {
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .product {
+            background-color: white;
+            width: 220px;
+            padding: 15px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px gray;
+        }
+
+        .product img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .product h3 {
+            color: #333;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+
+        .product button {
+            background-color: #2196F3;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        .product button:hover {
+            background-color: #0876c9;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <h2>فروشگاه من</h2>
+
+        <nav>
+            <a href="#">خانه</a>
+            <a href="#">محصولات</a>
+            <a href="#">درباره ما</a>
+            <a href="#">تماس</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Search -->
+
+    <div class="search">
+
+        <input type="text" placeholder="نام محصول را وارد کنید">
+
+        <button>جستجو</button>
+
+    </div>
+
+
+    <!-- Products -->
+
+    <h2 style="text-align:center;">محصولات فروشگاه</h2>
+
+    <div class="products">
+
+        <div class="product">
+
+            <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400">
+
+            <h3>گوشی موبایل</h3>
+
+            <p class="price">۲۰,۰۰۰,۰۰۰ تومان</p>
+
+            <button>افزودن به سبد خرید</button>
+
+        </div>
+
+
+        <div class="product">
+
+            <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=400">
+
+            <h3>لپ تاپ</h3>
+
+            <p class="price">۵۰,۰۰۰,۰۰۰ تومان</p>
+
+            <button>افزودن به سبد خرید</button>
+
+        </div>
+
+
+        <div class="product">
+
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400">
+
+            <h3>هدفون</h3>
+
+            <p class="price">۳,۰۰۰,۰۰۰ تومان</p>
+
+            <button>افزودن به سبد خرید</button>
+
+        </div>
+
+
+        <div class="product">
+
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400">
+
+            <h3>ساعت هوشمند</h3>
+
+            <p class="price">۵,۰۰۰,۰۰۰ تومان</p>
+
+            <button>افزودن به سبد خرید</button>
+
+        </div>
+
+    </div>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>فروشگاه اینترنتی من © 2026</p>
+
+    <
